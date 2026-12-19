@@ -9,7 +9,7 @@ profile:
   image: photo.jpg
   image_circular: true # crops the image to make it circular
 
-news: true  # includes a list of news items 
+news: false  # news is placed manually below the intro 
 latest_posts: false  # includes a list of the newest posts
 selected_papers: true # includes a list of papers marked as "selected={true}" 
 # social: true  # includes social icons at the bottom of the page
@@ -23,6 +23,11 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 
 I am a Postdoctoral researcher in the [AUTOLab](https://autolab.berkeley.edu/) at UC Berkeley, working with [Prof. Ken Goldberg](https://goldberg.berkeley.edu/). Prior to joining UC Berkeley, I obtained my Ph.D. and M.S. degree from Texas A&M University, advised by [Prof. Dezhen Song](https://mbzuai.ac.ae/study/faculty/dezhen-song/).  My research aims to make robots more capable and resilient in unstructured environments, spanning applications in manipulation, mobile manipulation and agricultural robotics. 
 
+
+<div class="section-block">
+<h2 class="section-title"><a href="{{ '/news/' | relative_url }}">News</a></h2>
+{% include news.html %}
+</div>
 
 <div class="section-block" markdown="1">
 <h2 class="section-title">Research Highlights: Agentic Robotics</h2>
