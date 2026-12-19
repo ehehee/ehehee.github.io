@@ -27,7 +27,7 @@ I am a Postdoctoral researcher in the [AUTOLab](https://autolab.berkeley.edu/) a
 <div class="section-block" markdown="1">
 <h2 class="section-title">Research Highlights: Agentic Robotics</h2>
 
-I develop **[Agentic Robotics](https://berkeleyautomation.github.io/agentic-robotics/)** at the UC Berkeley AUTOLab: a new approach to controlling robots in which coding agents, rather than people, write the robot's control program. Instead of collecting large amounts of robot data to train a black-box policy, the agents start from a short video of a task, build a physics simulation that matches it, and write the policy as ordinary, inspectable code. They then run that code in simulation, study its failures, and revise it again and again before it is deployed on real robots. Because what is learned lives in the code, people can read, check, and reuse it. With collaborators at NVIDIA, we released all of our code as [BART: the Berkeley Agentic Robotics Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit), and the work was featured in [The New York Times](https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html).
+I develop **[Agentic Robotics](https://berkeleyautomation.github.io/agentic-robotics/)** at the UC Berkeley AUTOLab: a paradigm for robot control in which LLM-based coding agents synthesize robot policies as executable programs. Instead of training end-to-end policies on large-scale demonstration data, the agents reconstruct a physics simulation of the target task from a short video (Real2Sim), generate a code-based policy, and iteratively refine it through closed-loop self-learning from simulated execution feedback prior to Sim2Real deployment. Because the learned behavior is encoded explicitly in program structure, the resulting policies are interpretable, verifiable, and reusable. In collaboration with NVIDIA, we open-sourced this pipeline as [BART: the Berkeley Agentic Robotics Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit), and the work was featured in [The New York Times](https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html).
 
 <div class="chip-row">
   <a class="chip" href="https://berkeleyautomation.github.io/agentic-robotics/">website</a>
@@ -35,10 +35,10 @@ I develop **[Agentic Robotics](https://berkeleyautomation.github.io/agentic-robo
   <a class="chip" href="https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html">NY Times feature</a>
 </div>
 
-- **Real2Sim:** [RoboSimStudio](https://robosimstudio.github.io) rebuilds a real task as a physics simulation from a video.
-- **Policies as code:** [GaP](https://graph-robots.github.io/gap/) has LLM agents write a robot policy as a graph of skills that runs on real robots.
-- **Self-learning:** in [Flip Anything](https://berkeleyautomation.github.io/flipanything/), a coding agent learns from its own failures in simulation and rewrites its policy until it works reliably.
-- **Foundation models as controllers:** the [Open Gemini Robot Harness](https://ehehee.github.io/blog/open-gemini-harness/) lets Gemini do bimanual handovers zero-shot.
+- **Real2Sim:** [RoboSimStudio](https://robosimstudio.github.io) reconstructs real-world manipulation tasks as physics simulations from video demonstrations.
+- **Policies as code:** [GaP](https://graph-robots.github.io/gap/) represents robot policies as executable skill graphs that a multi-agent LLM system synthesizes, verifies, and deploys on real robots.
+- **Self-learning:** [Flip Anything](https://berkeleyautomation.github.io/flipanything/) iteratively refines a code-based bimanual policy through automated failure analysis in simulation.
+- **Foundation models as controllers:** the [Open Gemini Robot Harness](https://ehehee.github.io/blog/open-gemini-harness/) enables zero-shot bimanual manipulation with a vision-language model.
 
-Earlier, I worked on vision-language models and robot data: [Robo2VLM](https://berkeleyautomation.github.io/robo2vlm/), [RoboVista](https://berkeleyautomation.github.io/robovista), [RoboSQ](https://berkeleyautomation.github.io/robosq/), and [RoboSegNet](https://berkeleyautomation.github.io/RoboSegNet/).
+My earlier work studied vision-language models for robot learning and robot data curation: [Robo2VLM](https://berkeleyautomation.github.io/robo2vlm/), [RoboVista](https://berkeleyautomation.github.io/robovista), [RoboSQ](https://berkeleyautomation.github.io/robosq/), and [RoboSegNet](https://berkeleyautomation.github.io/RoboSegNet/).
 </div>
