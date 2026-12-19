@@ -5,12 +5,12 @@
 // Morandi palette (matches berkeleyautomation.github.io/robovista)
 :root {
   --global-bg-color: #f9f9f7;
-  --global-code-bg-color: rgba(181, 9, 172, 0.05);
+  --global-code-bg-color: rgba(91, 58, 110, 0.05);
   --global-text-color: #0b0b0b;
   --global-text-color-2: #52514e;
   --global-text-color-light: #898781;
-  --global-theme-color: #1f5fae;
-  --global-hover-color: #154782;
+  --global-theme-color: #5b3a6e;
+  --global-hover-color: #442b52;
   --global-block-bg-color: #fcfcfb;
   --global-ring-color: rgba(11, 11, 11, 0.1);
   --global-baseline-color: #c3c2b7;
@@ -45,8 +45,8 @@ html[data-theme='dark'] {
   --global-text-color: #ffffff;
   --global-text-color-2: #c3c2b7;
   --global-text-color-light: #898781;
-  --global-theme-color: #7ab0f5;
-  --global-hover-color: #a6cbfa;
+  --global-theme-color: #c3a3d6;
+  --global-hover-color: #d8c2e6;
   --global-block-bg-color: #1a1a19;
   --global-ring-color: rgba(255, 255, 255, 0.1);
   --global-baseline-color: #383835;
