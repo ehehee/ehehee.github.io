@@ -27,7 +27,7 @@ I am a Postdoctoral researcher in the [AUTOLab](https://autolab.berkeley.edu/) a
 <div class="section-block" markdown="1">
 <h2 class="section-title">Research Highlights: Agentic Robotics</h2>
 
-I develop **[Agentic Robotics](https://berkeleyautomation.github.io/agentic-robotics/)** with UC Berkeley AUTOLab and NVIDIA: coding agents build a simulation of the task, write the robot policy as code, and improve it by self-learning before it runs on real robots. Our code is open in [BART](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit), and the work was featured in [The New York Times](https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html).
+I develop **[Agentic Robotics](https://berkeleyautomation.github.io/agentic-robotics/)** at the UC Berkeley AUTOLab: a new approach to controlling robots in which coding agents, rather than people, write the robot's control program. Instead of collecting large amounts of robot data to train a black-box policy, the agents start from a short video of a task, build a physics simulation that matches it, and write the policy as ordinary, inspectable code. They then run that code in simulation, study its failures, and revise it again and again before it is deployed on real robots. Because what is learned lives in the code, people can read, check, and reuse it. With collaborators at NVIDIA, we released all of our code as [BART: the Berkeley Agentic Robotics Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit), and the work was featured in [The New York Times](https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html).
 
 <div class="chip-row">
   <a class="chip" href="https://berkeleyautomation.github.io/agentic-robotics/">website</a>
