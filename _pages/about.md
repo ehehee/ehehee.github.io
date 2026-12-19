@@ -36,8 +36,8 @@ I develop **[Agentic Robotics](https://berkeleyautomation.github.io/agentic-robo
 </div>
 
 - **Real2Sim:** [RoboSimStudio](https://robosimstudio.github.io) rebuilds a real task as a physics simulation from a video.
-- **Policies as code:** [GaP](https://graph-robots.github.io/gap/) (CoRL 2026 <em>Spotlight</em>) has LLM agents write a robot policy as a graph of skills, reaching 0.93–0.99 success on real robots.
-- **Self-learning:** in [Flip Anything](https://berkeleyautomation.github.io/flipanything/), a coding agent improves its own policy from 24.7% to 95.0% success over 36 versions.
+- **Policies as code:** [GaP](https://graph-robots.github.io/gap/) has LLM agents write a robot policy as a graph of skills that runs on real robots.
+- **Self-learning:** in [Flip Anything](https://berkeleyautomation.github.io/flipanything/), a coding agent learns from its own failures in simulation and rewrites its policy until it works reliably.
 - **Foundation models as controllers:** the [Open Gemini Robot Harness](https://ehehee.github.io/blog/open-gemini-harness/) lets Gemini do bimanual handovers zero-shot.
 
 Earlier, I worked on vision-language models and robot data: [Robo2VLM](https://berkeleyautomation.github.io/robo2vlm/), [RoboVista](https://berkeleyautomation.github.io/robovista), [RoboSQ](https://berkeleyautomation.github.io/robosq/), and [RoboSegNet](https://berkeleyautomation.github.io/RoboSegNet/).
